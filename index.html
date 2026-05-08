@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberSecurity Hub — Stay Safe Online</title>
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Share+Tech+Mono&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════
+       NAVIGATION BAR
+  ════════════════════════════════════════ -->
+  <nav class="navbar navbar-expand-lg cyber-nav">
+    <div class="container">
+      <!-- Brand -->
+      <a class="navbar-brand" href="index.html">
+        <span>&#8250;</span> CYBER<span>HUB</span>
+      </a>
+      <!-- Mobile toggle -->
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navMenu"
+              aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- Links -->
+      <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+        <ul class="navbar-nav gap-1">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="awareness.html">Awareness</a></li>
+          <li class="nav-item"><a class="nav-link" href="password-checker.html">Password Checker</a></li>
+          <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ════════════════════════════════════════
+       HERO SECTION
+  ════════════════════════════════════════ -->
+  <section class="hero-section">
+    <!-- Matrix rain background -->
+    <canvas id="matrix-canvas" style="width:100%;height:100%;position:absolute;inset:0;"></canvas>
+
+    <div class="container">
+      <div class="row align-items-center gy-5">
+
+        <!-- Left: Text -->
+        <div class="col-lg-6 hero-content">
+          <p class="hero-tag">[ SYSTEM ONLINE ] — THREAT LEVEL: HIGH</p>
+          <h1 class="hero-title">
+            Stay Safe Online with
+            <span class="accent glitch-text" data-text="CyberSecurity Awareness">CyberSecurity Awareness</span>
+          </h1>
+          <p class="hero-subtitle">
+            Protect your digital identity from modern cyber threats.
+            Learn. Detect. Defend — before hackers strike.
+          </p>
+
+          <!-- CTA buttons -->
+          <div class="d-flex flex-wrap gap-3">
+            <a href="awareness.html" class="btn-cyber">
+              <span>&#9654; Learn Now</span>
+            </a>
+            <a href="quiz.html" class="btn-cyber-outline">
+              Test Your Knowledge →
+            </a>
+          </div>
+
+          <!-- Stats row -->
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-num">4.2B</span>
+              <span class="stat-label">Records Breached / Year</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">39s</span>
+              <span class="stat-label">Avg. Attack Frequency</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">95%</span>
+              <span class="stat-label">Due to Human Error</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Animated shield -->
+        <div class="col-lg-6 d-flex justify-content-center">
+          <div class="hero-graphic">
+            <div class="shield-wrapper">
+              <div class="shield-outer"></div>
+              <div class="shield-mid"></div>
+              <div class="shield-inner">
+                <span class="shield-icon">🛡️</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       FEATURE CARDS SECTION
+  ════════════════════════════════════════ -->
+  <section class="section-pad">
+    <div class="container">
+
+      <!-- Section header -->
+      <div class="section-header">
+        <p class="section-tag">// Core Protections</p>
+        <h2 class="section-title">What You Need to <span class="accent">Know</span></h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <!-- 3 Feature cards -->
+      <div class="row g-4">
+
+        <!-- Card 1: Password Security -->
+        <div class="col-md-4">
+          <div class="cyber-card">
+            <p class="card-num">01 // PASSWORD_SECURITY</p>
+            <div class="card-icon">🔑</div>
+            <h3>Password Security</h3>
+            <p>
+              Weak passwords are the #1 entry point for cybercriminals.
+              Use 12+ characters mixing uppercase, lowercase, numbers and symbols.
+              Never reuse passwords across accounts — use a password manager.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 2: Phishing Protection -->
+        <div class="col-md-4">
+          <div class="cyber-card">
+            <p class="card-num">02 // PHISHING_PROTECTION</p>
+            <div class="card-icon">🎣</div>
+            <h3>Phishing Protection</h3>
+            <p>
+              Phishing emails mimic trusted senders to steal credentials.
+              Always verify the sender's domain, never click suspicious links,
+              and report fraudulent emails to your IT or security team immediately.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 3: Malware Defense -->
+        <div class="col-md-4">
+          <div class="cyber-card">
+            <p class="card-num">03 // MALWARE_DEFENSE</p>
+            <div class="card-icon">🦠</div>
+            <h3>Malware Defense</h3>
+            <p>
+              Malware can encrypt your files, steal data or spy on you silently.
+              Keep antivirus updated, avoid unknown downloads, and patch your OS
+              and software regularly to close security vulnerabilities.
+            </p>
+          </div>
+        </div>
+
+      </div><!-- /row -->
+
+      <!-- Quick-action cards row -->
+      <div class="row g-4 mt-2">
+        <div class="col-md-6">
+          <div class="cyber-card d-flex align-items-center gap-3">
+            <div class="card-icon mb-0" style="flex-shrink:0;">🔐</div>
+            <div>
+              <h3 style="font-size:0.9rem;margin-bottom:0.3rem;">Check Your Password Strength</h3>
+              <p style="margin-bottom:0.75rem;">Instantly analyze how strong your password is and get actionable tips.</p>
+              <a href="password-checker.html" class="btn-cyber-outline" style="font-size:0.75rem;padding:0.4rem 1rem;">Run Checker →</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="cyber-card d-flex align-items-center gap-3">
+            <div class="card-icon mb-0" style="flex-shrink:0;">📋</div>
+            <div>
+              <h3 style="font-size:0.9rem;margin-bottom:0.3rem;">Take the Phishing Quiz</h3>
+              <p style="margin-bottom:0.75rem;">Test your ability to identify phishing attempts with 6 real-world scenarios.</p>
+              <a href="quiz.html" class="btn-cyber-outline" style="font-size:0.75rem;padding:0.4rem 1rem;">Start Quiz →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       THREAT STATISTICS STRIP
+  ════════════════════════════════════════ -->
+  <section style="background:var(--bg-secondary);border-top:1px solid var(--border-dim);border-bottom:1px solid var(--border-dim);padding:3rem 0;">
+    <div class="container">
+      <div class="row g-3 text-center">
+        <div class="col-6 col-md-3">
+          <div class="threat-counter">
+            <span class="counter-num" data-target="560000" data-suffix="">0</span>
+            <span class="counter-label">New Malware Daily</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="threat-counter">
+            <span class="counter-num" data-target="3400000" data-suffix="">0</span>
+            <span class="counter-label">Phishing Sites Active</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="threat-counter">
+            <span class="counter-num" data-target="8000000000" data-suffix="">0</span>
+            <span class="counter-label">Daily Spam Emails</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="threat-counter">
+            <span class="counter-num" data-target="148" data-suffix="B">0</span>
+            <span class="counter-label">Annual Cybercrime Cost ($)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════ -->
+  <footer class="cyber-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <p class="footer-brand">&#8250; CYBER<span style="color:var(--neon-cyan);">HUB</span></p>
+          <p class="footer-tagline">CyberSecurity Awareness &amp; Tools Hub<br>Empowering users to stay safe in the digital world.</p>
+        </div>
+        <div class="col-lg-4">
+          <p style="font-family:var(--font-mono);font-size:0.75rem;color:var(--neon-green);letter-spacing:0.1em;margin-bottom:0.75rem;">// Navigation</p>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="awareness.html">Awareness Tips</a></li>
+            <li><a href="password-checker.html">Password Checker</a></li>
+            <li><a href="quiz.html">Phishing Quiz</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <p style="font-family:var(--font-mono);font-size:0.75rem;color:var(--neon-green);letter-spacing:0.1em;margin-bottom:0.75rem;">// Quick Tips</p>
+          <ul class="footer-links">
+            <li><a href="#">Use a VPN on public WiFi</a></li>
+            <li><a href="#">Enable 2FA on all accounts</a></li>
+            <li><a href="#">Keep software updated</a></li>
+            <li><a href="#">Back up your data regularly</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 CyberSecurity Hub. All Rights Reserved. &nbsp;|&nbsp;
+        <span style="color:var(--neon-green);">Stay Safe. Stay Secure.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>

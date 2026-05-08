@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phishing Test Quiz — CyberHub</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Share+Tech+Mono&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════
+       NAVIGATION
+  ════════════════════════════════════════ -->
+  <nav class="navbar navbar-expand-lg cyber-nav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><span>&#8250;</span> CYBER<span>HUB</span></a>
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navMenu"
+              aria-controls="navMenu" aria-expanded="false">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+        <ul class="navbar-nav gap-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="awareness.html">Awareness</a></li>
+          <li class="nav-item"><a class="nav-link" href="password-checker.html">Password Checker</a></li>
+          <li class="nav-item"><a class="nav-link active" href="quiz.html">Quiz</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ════════════════════════════════════════
+       PAGE HERO
+  ════════════════════════════════════════ -->
+  <section class="page-hero">
+    <div class="container">
+      <p class="section-tag mb-2">// phishing_detector_test.exe — initializing</p>
+      <h1>Phishing <span class="text-neon">Test</span> Quiz</h1>
+      <p class="mt-2">Test your knowledge: Can you identify phishing attempts?</p>
+      <!-- Progress indicator -->
+      <div class="d-flex justify-content-center gap-2 mt-3">
+        <span style="font-family:var(--font-mono);font-size:0.75rem;color:var(--text-muted);">6 questions &nbsp;|&nbsp; No time limit &nbsp;|&nbsp; Instant results</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       QUIZ FORM
+  ════════════════════════════════════════ -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="quiz-container">
+
+        <form id="quiz-form" novalidate>
+
+          <!-- ── Question 1 ── -->
+          <div class="question-card" data-q="QUESTION 01 / 06">
+            <p class="question-text">Which email address is a phishing attempt?</p>
+            <div>
+              <label class="option-label">
+                <input type="radio" name="q1" value="a" />
+                <span class="option-letter">A</span>
+                support@paypal.com
+              </label>
+              <label class="option-label">
+                <input type="radio" name="q1" value="b" />
+                <span class="option-letter">B</span>
+                support@paypa1-secure.net &nbsp;<span style="color:#ff2244;font-size:0.72rem;">(look closely!)</span>
+              </label>
+              <label class="option-label">
+                <input type="radio" name="q1" value="c" />
+                <span class="option-letter">C</span>
+                noreply@paypal-help.com
+              </label>
+              <label class="option-label">
+                <input type="radio" name="q1" value="d" />
+                <span class="option-letter">D</span>
+                billing@paypal.co
+              </label>
+            </div>
+          </div>
+
+          <!-- ── Question 2 ── -->
+          <div class="question-card" data-q="QUESTION 02 / 06">
+            <p class="question-text">What should you do if you receive a suspicious link in an email from an unknown sender?</p>
+            <div>
+              <label class="option-label">
+                <input type="radio" name="q2" value="a" />
+                <span class="option-letter">A</span>
+                Click it to verify if it is safe
+              </label>
+              <label class="option-label">
+                <input type="radio" name="q2" value="b" />
+                <span class="option-letter">B</span>
+                Forward it to your friends to warn them
+              </label>
+              <label class="option-label">
+                <input type="radio" name="q2" value="c" />
+                <span class="option-letter">C</span>
+                Do NOT click — report it to your IT/security team
+              </label>
+              <label class="option-label">
+                <input type="radio" name="q2" value="d" />
+                <span class="option-letter">D</span>
+                Reply to the sender asking if it is legitimate
+              </label>
+            </div>
+          </div>
+
+          <!-- ── Question 3 ── -->
+          <div class="question-card" data-q="QUESTION 03 / 06">
+            <p class="question-text">Which website URL looks suspicious and should NOT be trusted?</p>
+            <div>
+              <label class="option-label">
+                <input type="radio" name="q3" value="a" />
+                <span class="option-letter">A</span>
+                http://amaz0n-deals.net/login
+              </label>
+              <label class="option-label">
+                <input type="radio" name="q3" value="b" />
+                <span class="option-letter">B</span>
+                https://www.amazon.com
+              </label>
+              <label class="option-label">
+                <input type="radio" name="q3" value="c" />
+                <span class="option-letter">C</span>
+                https://amazon.com/deals
+              </label>
+              <label class="option-label">
+                <input type="radio" name="q3" value="d" />
+                <span class="option-letter">D</span>
+                https://shop.amazon.com
+              </label>
+            </div>
+          </div>
+
+          <!-- ── Question 4 ── -->
+          <div class="question-card" data-q="QUESTION 04 / 06">
+            <p class="question-text">
+              You receive an urgent email: <em style="color:var(--neon-yellow);">"Your bank account is compromised! Click here to secure it immediately."</em>
+              The link leads to <code style="font-size:0.8rem;">http://secure-bankofamerica-login.xyz</code>. Is it safe to enter your password?
+            </p>
+            <div>
+              <label class="option-label">
+                <input type="radio" name="q4" value="a" />
+                <span class="option-letter">A</span>
+                Yes — the email says it is urgent and official
+              </label>
+              <label class="option-label">
+                <input type="radio" name="q4" value="b" />
+                <span class="option-letter">B</span>
+                No — the URL domain is suspicious and not the bank's real domain
+              </label>
+              <label class="option-label">
+                <input type="radio" name="q4" value="c" />
+                <span class="option-letter">C</span>
+                Yes — if the page looks legitimate, it must be safe
+              </label>
+              <label class="option-label">
+                <input type="radio" name="q4" value="d" />
+                <span class="option-letter">D</span>
+                Yes — all HTTPS sites are trustworthy
+              </label>
+            </div>
+          </div>
+
+          <!-- ── Question 5 ── -->
+          <div class="question-card" data-q="QUESTION 05 / 06">
+            <p class="question-text">Which of the following BEST indicates a legitimate business email?</p>
+            <div>
+              <label class="option-label">
+                <input type="radio" name="q5" value="a" />
+                <span class="option-letter">A</span>
+                The email has a professional logo and signature
+              </label>
+              <label class="option-label">
+                <input type="radio" name="q5" value="b" />
+                <span class="option-letter">B</span>
+                The email addresses you by name
+              </label>
+              <label class="option-label">
+                <input type="radio" name="q5" value="c" />
+                <span class="option-letter">C</span>
+                The sender's address uses the official company domain (e.g., @company.com)
+              </label>
+              <label class="option-label">
+                <input type="radio" name="q5" value="d" />
+                <span class="option-letter">D</span>
+                The email was sent from a Gmail or Hotmail address
+              </label>
+            </div>
+          </div>
+
+          <!-- ── Question 6 ── -->
+          <div class="question-card" data-q="QUESTION 06 / 06">
+            <p class="question-text">
+              You receive an email with an unexpected attachment named
+              <code style="font-size:0.8rem;">Invoice_2026.exe</code> from someone you don't recognize.
+              Should you open it?
+            </p>
+            <div>
+              <label class="option-label">
+                <input type="radio" name="q6" value="a" />
+                <span class="option-letter">A</span>
+                Yes — it might be an important invoice I missed
+              </label>
+              <label class="option-label">
+                <input type="radio" name="q6" value="b" />
+                <span class="option-letter">B</span>
+                No — .exe files from unknown senders are almost always malware
+              </label>
+              <label class="option-label">
+                <input type="radio" name="q6" value="c" />
+                <span class="option-letter">C</span>
+                Yes — my antivirus will catch any threats automatically
+              </label>
+              <label class="option-label">
+                <input type="radio" name="q6" value="d" />
+                <span class="option-letter">D</span>
+                Yes — if the attachment is small, it cannot contain malware
+              </label>
+            </div>
+          </div>
+
+        </form><!-- /quiz-form -->
+
+        <!-- Submit / Reset buttons -->
+        <div class="d-flex gap-3 mt-4 flex-wrap">
+          <button class="btn-cyber" id="submit-quiz">
+            <span>&#9654; Submit Quiz</span>
+          </button>
+          <button class="btn-cyber-outline" id="reset-quiz">
+            ↺ Reset
+          </button>
+        </div>
+
+        <!-- ── Score Display ── -->
+        <div class="score-display mt-4" id="score-display">
+          <p style="font-family:var(--font-mono);font-size:0.75rem;color:var(--text-muted);letter-spacing:0.15em;margin-bottom:0.5rem;">// RESULT</p>
+          <div class="score-num">
+            <span id="score-value">0</span><span style="font-size:2rem;color:var(--text-muted)">/6</span>
+          </div>
+          <p style="font-family:var(--font-mono);font-size:0.85rem;color:var(--text-muted);margin-top:0.5rem;">Your Score</p>
+        </div>
+
+      </div><!-- /quiz-container -->
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       RESULT MODAL
+  ════════════════════════════════════════ -->
+  <div class="modal fade" id="resultModal" tabindex="-1" aria-labelledby="resultModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="resultModalLabel">&gt; quiz_result.log</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-center py-4">
+          <div class="result-emoji" id="result-emoji">🛡️</div>
+          <p class="result-msg" id="result-msg">Excellent! You're Cyber-Safe!</p>
+          <p class="result-sub" id="result-sub">Score: 6/6</p>
+
+          <!-- Score bar in modal -->
+          <div class="strength-bar-wrapper mt-3">
+            <div class="strength-bar" id="modal-bar" style="background:var(--neon-green);"></div>
+          </div>
+        </div>
+        <div class="modal-footer justify-content-between">
+          <a href="awareness.html" class="btn-cyber-outline" style="font-size:0.78rem;padding:0.5rem 1rem;">
+            Study Tips →
+          </a>
+          <button type="button" class="btn-cyber" data-bs-dismiss="modal" style="font-size:0.78rem;padding:0.5rem 1.5rem;">
+            <span>Close</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════ -->
+  <footer class="cyber-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <p class="footer-brand">&#8250; CYBER<span style="color:var(--neon-cyan);">HUB</span></p>
+          <p class="footer-tagline">CyberSecurity Awareness &amp; Tools Hub</p>
+        </div>
+        <div class="col-lg-4">
+          <p style="font-family:var(--font-mono);font-size:0.75rem;color:var(--neon-green);letter-spacing:0.1em;margin-bottom:0.75rem;">// Navigation</p>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="awareness.html">Awareness Tips</a></li>
+            <li><a href="password-checker.html">Password Checker</a></li>
+            <li><a href="quiz.html">Phishing Quiz</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <p style="font-family:var(--font-mono);font-size:0.75rem;color:var(--neon-green);letter-spacing:0.1em;margin-bottom:0.75rem;">// Key Answers</p>
+          <ul class="footer-links">
+            <li><a href="#">Always verify sender domains</a></li>
+            <li><a href="#">Never click suspicious links</a></li>
+            <li><a href="#">HTTPS ≠ safe by itself</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 CyberSecurity Hub. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+
+  <!-- Extra: animate modal score bar -->
+  <script>
+    document.getElementById('resultModal').addEventListener('shown.bs.modal', function () {
+      const scoreVal = parseInt(document.getElementById('score-value').textContent);
+      const bar = document.getElementById('modal-bar');
+      const pct = (scoreVal / 6) * 100;
+      const color = scoreVal >= 5 ? '#00ff88' : scoreVal >= 3 ? '#ffe600' : '#ff2244';
+      bar.style.width = pct + '%';
+      bar.style.backgroundColor = color;
+      bar.style.color = color;
+    });
+  </script>
+</body>
+</html>
